@@ -3,13 +3,19 @@
     "name": "com.mailmergic/mailmergic",
     "title": "MailMergic",
     "description": "PDF mail merge from spreadsheets: fill PDF, Word and Excel templates, then download or email each.",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "websiteUrl": "https://mailmergic.com/ai-assistants",
+    "repository": {
+        "url": "https://github.com/mailmergic/mailmergic-mcp",
+        "source": "github"
+    },
     "icons": [
         {
             "src": "https://mailmergic.com/apple-touch-icon.png",
             "mimeType": "image/png",
-            "sizes": ["180x180"]
+            "sizes": [
+                "180x180"
+            ]
         }
     ],
     "remotes": [
