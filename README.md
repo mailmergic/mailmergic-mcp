@@ -65,3 +65,7 @@ The assistant receives only what it asks for in your conversation: template name
 Write to support@mailmergic.com.
 
 MailMergic is made by MailMergic GmbH, Eschborn, Germany. [Terms](https://mailmergic.com/terms) · [Privacy](https://mailmergic.com/privacy)
+
+## License
+
+The contents of this repository (documentation and registry entry) are under the [MIT License](LICENSE). The hosted MailMergic service is not open source; using it is subject to the [Terms](https://mailmergic.com/terms).
